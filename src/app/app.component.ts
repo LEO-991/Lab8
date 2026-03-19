@@ -1,12 +1,13 @@
-import { Component } from '@angular/core';
+import { Component,signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { PokemonFormComponent } from './pokemon-form/pokemon-form.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [PokemonFormComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'Saro-App';
+  protected readonly title = signal('Saro-App');
 }
